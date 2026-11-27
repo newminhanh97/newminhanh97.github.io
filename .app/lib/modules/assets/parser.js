@@ -52,7 +52,7 @@ async function buildPaths(templateDir, outputDir, src) {
 
   let destDir = path.join(outputDir, assetSubdir);
   let destPath = path.join(destDir, assetBasename);
-  let relativeDestPath = path.join("./", assetSubdir, assetBasename);
+  let relativeDestPath = `./${assetSubdir ? `${assetSubdir.split(path.sep).join("/")}/` : ""}${assetBasename}`;
 
   if (isProduction) {
     const hash = await hashFile(assetPath);
