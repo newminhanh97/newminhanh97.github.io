@@ -26,7 +26,7 @@ scalability, and compatibility.
 
 Good testers think about both the behaviour and the quality.
 
-![Functional and non-functional testing comparison](./images/functional-vs-non-functional-testing.png)
+![Functional and non-functional testing comparison](./images/functional-vs-non-functional-testing-new.png)
 
 
 ## 4. Test Cases
