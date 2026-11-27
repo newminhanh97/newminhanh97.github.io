@@ -100,6 +100,20 @@ export default defineConfig({
         ],
       },
       {
+        label: "Automation",
+        collapsible: true,
+        groups: [
+          {
+            query: createNotesQuery({
+              pattern: "^/Automation/",
+              tree: {
+                expanded: false,
+              },
+            }),
+          },
+        ],
+      },
+      {
         label: "11ty",
         collapsible: true,
         expanded: false,
