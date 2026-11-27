@@ -52,6 +52,23 @@ export default defineConfig({
         ],
       },
       {
+        label: "Manual Testing",
+        collapsible: true,
+        groups: [
+          {
+            query: createNotesQuery({
+              pattern: "^/Manual Testing/",
+              tree: {
+                expanded: false,
+                replace: {
+                  "^/Manual Testing/": "/",
+                },
+              },
+            }),
+          },
+        ],
+      },
+      {
         label: "Version Control & CI",
         collapsible: true,
         groups: [

@@ -1,0 +1,46 @@
+---
+sort: 1
+navTitle: Manual
+---
+
+
+## 1. What is Software Testing?
+
+Software testing is the process of evaluating software to **identify defects**, **reduce risk**, and provide **information about quality** so the team can make better release decisions.
+
+![Software testing process: evaluate, identify defects, reduce risk, and inform decisions](./images/software-testing-process.png)
+
+## 2. Verification vs. Validation
+
+![Verification and validation comparison](./images/verification-validation.png)
+
+
+## 3. Functional vs. Non-Functional Testing
+
+- Functional testing checks **what** the system does. It validates features and
+behaviours.
+
+- Non-functional testing checks **how well** the system works. It validates
+quality attributes such as performance, security, usability, reliability,
+scalability, and compatibility.
+
+Good testers think about both the behaviour and the quality.
+
+![Functional and non-functional testing comparison](./images/functional-vs-non-functional-testing.png)
+
+
+## 4. Test Cases
+
+A good test case is **clear**, **repeatable**, and **focused** on a specific
+objective.
+
+**Types to consider**
+
+- **Positive testing:** Tests the expected happy path.
+- **Negative testing:** Tests invalid or unexpected inputs.
+- **Boundary testing:** Tests at the limits, such as minimum or maximum values.
+- **Edge case testing:** Tests unusual but possible scenarios.
+
+**Clear test cases = Repeatable testing = Better quality**
+
+![Test cases elements and types](./images/test-cases-elements.png)
