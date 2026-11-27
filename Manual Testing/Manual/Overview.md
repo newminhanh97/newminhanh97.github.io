@@ -59,3 +59,23 @@ There is rarely a perfect answer; show your thinking, explain your approach,
 and communicate clearly.
 
 ![Scenario questions interview examples](./images/scenario-questions.png)
+
+## 7. Severity vs. Priority
+
+**Severity** describes the impact of the defect on the system. It is about the
+damage.
+
+**Priority** describes how soon the defect needs to be fixed. It is about
+urgency.
+
+A high-severity defect is not always high priority, and a low-severity defect
+can be high priority.
+
+| Level | Examples |
+| --- | --- |
+| Critical | System down or major functionality broken |
+| High | Major feature not working as expected |
+| Medium | Minor feature issue or workaround available |
+| Low | Cosmetic issue or minor impact |
+
+![Severity vs. Priority comparison](./images/severity-vs-priority.png)
