@@ -51,3 +51,11 @@ A good bug report helps the team understand, reproduce, and fix the issue
 quickly.
 
 ![Bug report elements](./images/bug-report-elements.png)
+
+## 6. Scenario Questions
+
+Interviewers use scenarios to understand how you think in real situations.
+There is rarely a perfect answer; show your thinking, explain your approach,
+and communicate clearly.
+
+![Scenario questions interview examples](./images/scenario-questions.png)
