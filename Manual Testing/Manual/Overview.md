@@ -44,3 +44,10 @@ objective.
 **Clear test cases = Repeatable testing = Better quality**
 
 ![Test cases elements and types](./images/test-cases-elements.png)
+
+## 5. Bug Reports
+
+A good bug report helps the team understand, reproduce, and fix the issue
+quickly.
+
+![Bug report elements](./images/bug-report-elements.png)
